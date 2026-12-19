@@ -27,6 +27,7 @@
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | 所有后续开发 Agent 必须遵守的项目规则及 Pipecat 原有工程规范。 |
 | [产品路线与验收](docs/small-k/ROADMAP.md) | 产品范围、技术边界、分阶段交付和安全发布门槛。 |
+| [Pipecat 源码能力分析](docs/small-k/PIPECAT_SOURCE_REVIEW.md) | 源码级复用地图、六项产品差距、候选技术方案及验证要点。 |
 | [持续交接记录](docs/small-k/HANDOFF.md) | 新会话必读；记录当前版本、已验证事实、未完成工作、下一步和恢复方法。 |
 | [决策记录](docs/small-k/DECISIONS.md) | 已确认的关键约束及待确认事项，避免不同会话反复推翻方向。 |
 
