@@ -15,6 +15,10 @@
 | 情绪表达 | 帮助辨认和表达感受、练习简单的情绪调节；需要时鼓励寻求可信成人支持。 |
 | 社交能力培养 | 通过角色游戏、分享、轮流、协商、道歉等场景，引导现实中的积极互动。 |
 
+## 小K探索版
+
+[体验版 0.1.0：启动及源码说明](apps/small_k/preview/README.md) — 成人文本/可选语音探索入口，基于当前 Pipecat 原生 Pipeline。Windows EXE 为首次联网安装的自解包启动器；真实 Windows 及实际模型/音频验证待完成。禁止直接作为儿童正式产品。
+
 ## 技术路线与研发约束
 
 - **Pipecat 原生优先**：以当前仓库的 Pipecat 源码为技术底座，直接复用 Frame、Pipeline、Worker、语音服务、Transport、VAD/轮次管理、Context、Flows 和 Evals 等已有能力；小K的儿童陪伴逻辑独立于通用框架代码。
