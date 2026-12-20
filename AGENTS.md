@@ -6,6 +6,8 @@ This file provides guidance to AI coding agents when working with code in this r
 
 本仓库用于研发小K（Small-K）：基于现有 Pipecat 源码、专门面向儿童的 AI 陪伴 Agent。项目的六项核心能力为日常聊天、互动故事、语言启蒙、知识学习、情绪表达和社交能力培养。儿童安全、家庭关系、隐私和真实可用性优先于增加功能。
 
+产品定位见 [D008](docs/small-k/DECISIONS.md#d008)。涉及人格、提示词、对话或记忆的变更，需用合成场景检查同一个小K能否随孩子的成长和当下意愿调整表达。忠诚体现为诚实、守边界和维护孩子的长远利益。不得把长期陪伴写成永久在线、永不遗忘、无条件附和或排他关系的承诺。关闭记忆后仍应提供友善、完整的基本陪伴。
+
 ### 1. 每次开始工作前
 
 1. 确认仓库为 `zwlyn/small-k`、当前分支及 HEAD；读取 [README](README.md)、本文件、[交接记录](docs/small-k/HANDOFF.md)、[路线与验收](docs/small-k/ROADMAP.md) 和 [决策记录](docs/small-k/DECISIONS.md)。

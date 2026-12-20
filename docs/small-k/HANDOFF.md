@@ -4,8 +4,9 @@
 
 ## 当前检查点
 
-- 日期：2026-12-19（中国时间）。
-- 仓库：zwlyn/small-k，main；前一源码审查基线 `8a644614e8e4f92068a3431e51830fc9194d18ec`。
+- 日期：2026-12-20（中国时间）。
+- 仓库：zwlyn/small-k，main；探索版代码基线 `3948cfc8f838c1beffe2e86590e9dc9c926a8b74`。
+- 本轮仅更新文档。已将「赛博朋克挚友」定位记入 [D008](DECISIONS.md#d008)，同步 README、AGENTS、成长场景和交接。文档检查见下表。成长适配与跨会话记忆仍是目标，未改变程序或重打包。下一步仍为 S1 成人实机验证，增加离开时停止且不挽留场景。
 - S1 探索版 0.1.0：新增 [应用入口及说明](../../apps/small_k/preview/README.md)、真实 Pipecat 文本 Pipeline、可选本地语音 Pipeline、Windows x64 自解包启动器及打包脚本、[合成数据冒烟测试](../../tests/small_k/preview_smoke.py)。仅限成人测试，S1 尚未通过完整验收。
 - 指定模型服务地址作为私有打包参数嵌入交付 EXE，不写入公开仓库；API Key 仅由用户手动输入于应用窗口。TLS 使用 OS 信任/可选 CA，不关闭证书校验。
 - 启动器封装原生 Pipecat 源码和 uv 0.9.18，初次运行安装 Python 3.12/依赖；语音模式额外安装 FunASR、Kokoro、PyAudio，并在首次打开语音会话时加载或下载模型。Windows 实际运行待验证。
@@ -15,6 +16,7 @@
 
 | 项目 | 状态 | 证据 |
 | --- | --- | --- |
+| D008 文档一致性 | PASS（静态） | 对照 GitHub 基线检查五份文档的变更范围、D008 引用和阶段顺序。新增行为场景 NOT RUN。 |
 | 基线源码获取及核心依赖安装 | PASS（Linux） | `uv venv --python <Python3.12> .venv`，`uv pip install --python .venv/bin/python -e .` |
 | Python 编译 | PASS | `.venv/bin/python -m py_compile apps/small_k/preview/*.py` |
 | 原生 Pipecat 文本管线 | PASS（本地合成 SSE API） | `.venv/bin/python tests/small_k/preview_smoke.py`：发现模型、两轮 streaming Chat Completions、上下文保留、推理文本拒绝、会话取消。没有真实模型调用。 |
